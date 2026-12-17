@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-04",
+  "components": [
+    {
+      "project": "openai/codex",
+      "version": "Windows 0.146.0; WSL 0.174.0",
+      "status": "Windows app CLI preserved; WSL upgraded in separate managed prefix, official existing auth/model response verified; old WSL 0.146 preserved"
+    },
+    {
+      "project": "anthropics/claude-code",
+      "version": "2.1.237",
+      "status": "existing Windows; installed WSL; authenticated both"
+    },
+    {
+      "project": "openai/codex-plugin-cc",
+      "version": "1.0.6",
+      "status": "installed both clients; automatic stop gate off"
+    },
+    {
+      "project": "local/ai-review",
+      "version": "1.0.5",
+      "status": "Desktop1.0.5 active; actual in-chat start/status review completed after restart"
+    },
+    {
+      "package": "@ast-grep/cli",
+      "version": "0.51.3",
+      "profile": "core",
+      "status": "installed"
+    },
+    {
+      "package": "@fission-ai/openspec",
+      "version": "2.3.0",
+      "profile": "core",
+      "status": "installed"
+    },
+    {
+      "package": "ccusage",
+      "version": "20.1.2",
+      "profile": "core",
+      "status": "installed"
+    },
+    {
+      "package": "lefthook",
+      "version": "2.2.4",
+      "profile": "core",
+      "status": "installed"
+    },
+    {
+      "package": "@playwright/mcp",
+      "version": "0.0.86",
+      "profile": "web",
+      "status": "installed; optional profiles not globally enabled"
+    },
+    {
+      "package": "chrome-devtools-mcp",
+      "version": "1.15.0",
+      "profile": "web",
+      "status": "installed; optional profiles not globally enabled"
+    },
+    {
+      "package": "context-mode",
+      "version": "2.2.7",
+      "profile": "context",
+      "status": "Codex global MCP and Claude plugin; Windows and WSL"
+    },
+    {
+      "repo": "astral-sh/uv",
+      "version": "0.13.12",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-pc-windows-msvc.zip",
+      "sha256": "12c4aa5774d2924cbc8b9b7a6b351951f9dfc5d7f11995742ed558434114bd1d"
+    },
+    {
+      "repo": "BurntSushi/ripgrep",
+      "version": "16.0.0",
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "f418ae83e63046a94a7b5f3a44bf3a169f66e689164856ecee02547131c73931"
+    },
+    {
+      "repo": "gitleaks/gitleaks",
+      "version": "v8.30.1",
+      "url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip",
+      "sha256": "d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e"
+    },
+    {
+      "project": "heelee912/chiikawa-dots-pets",
+      "commit": "bb96582f525fbdf88a236b4703433ae92bfd5888",
+      "count": 11,
+      "status": "installed native Windows Codex v2 assets; restart/select required"
+    },
+    {
+      "project": "Yeachan-Heo/oh-my-codex",
+      "version": "0.22.35",
+      "status": "Windows CLI; WSL CLI/project setup/runtime installed; Worktree creation verified; live worker readiness failed, interactive diagnosis pending",
+      "linuxRuntime": {
+        "version": "0.22.35",
+        "sha256": "3c924f0f1864fd2cc7ea089866214d22503cb8babc876e7c6f53d077b82c5ec5",
+        "verification": "pinned upstream checksum downloader"
+      }
+    },
+    {
+      "project": "obra/superpowers",
+      "version": "7.0.2",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "status": "six procedures through expert-workflows 1.1.0; Windows and WSL both clients"
+    },
+    {
+      "project": "rtk-ai/rtk",
+      "version": "1.3.0",
+      "edition": "OSS",
+      "status": "Windows checksum-verified; no proxy, no rewrite hook"
+    },
+    {
+      "project": "upstash/context7",
+      "status": "canonical Codex global public HTTP MCP; no API key"
+    },
+    {
+      "package": "Ubuntu bubblewrap",
+      "version": "0.9.0-1ubuntu0.3",
+      "status": "installed in Ubuntu-24.04 via signed Ubuntu repository; no sandbox bypass"
+    }
+  ],
+  "sourceOnly": [
+    "lzhgus/cc-plugin-codex (locally patched; inactive)"
+  ],
+  "serena": {
+    "version": "2.1.1.dev0",
+    "commit": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
+    "status": "Windows and WSL isolated venv; canonical Codex global MCP"
+  },
+  "notAdopted": [
+    "Codex 0.171.0 experiment; removed",
+    "ECC",
+    "gstack",
+    "Claude Mem",
+    "Beads"
+  ],
+  "primaryInterface": "Codex Desktop",
+  "desktop": {
+    "guidance": "deployed Windows shared AGENTS and skills; Desktop native orchestration",
+    "modelPreference": "original Desktop default restored from verified backup; CLI model isolated in file profiles",
+    "reviewMcpPolicy": "actual current Desktop1.0.5 policy call passed",
+    "claudeReview": "actual current Desktop review_changes/review_status completed; model elapsed16434ms; readonly and nonrecursive",
+    "additionalMcp": {
+      "registered": [
+        "serena",
+        "context-mode",
+        "context7"
+      ],
+      "currentChatTools": "serena symbol navigation, context-mode execution/reduction and context7 document query all invoked successfully after restart"
+    },
+    "terminalHookTrustRequired": false,
+    "appVersion": "26.1123.13983.0",
+    "tests": {
+      "passed": 31,
+      "failed": 0
+    },
+    "serenaDependencies": {
+      "typescript": "5.9.3",
+      "typescriptLanguageServer": "5.1.3",
+      "registryScope": "Serena-owned cache only; global npm unchanged"
+    }
+  }
+}

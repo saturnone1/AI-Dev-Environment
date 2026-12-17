@@ -1,0 +1,13 @@
+{
+  "name": "personal-ai-dev-environment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.15.0" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "diagnose": "node scripts/shared/ai-dev.mjs diagnose",
+    "verify": "node scripts/shared/verify.mjs",
+    "benchmark": "node scripts/shared/benchmark.mjs"
+  }
+}

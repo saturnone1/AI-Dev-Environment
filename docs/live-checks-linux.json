@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-04T09:48:43.448Z",
+  "plantedDefectTestExit": 1,
+  "results": [
+    {
+      "reviewer": "claude",
+      "status": "completed",
+      "passed": true,
+      "findings": 1,
+      "elapsedMs": 6730
+    },
+    {
+      "reviewer": "codex",
+      "status": "completed",
+      "passed": true,
+      "findings": 1,
+      "elapsedMs": 6992
+    }
+  ]
+}

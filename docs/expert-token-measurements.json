@@ -1,0 +1,25 @@
+{
+  "measuredAt": "2026-12-04T10:25:18.877Z",
+  "contextMode": {
+    "rawBytes": 1083952,
+    "reducedBytes": 108,
+    "outputBytesSavedPercent": 99.99,
+    "bothErrorMarkersPreserved": true
+  },
+  "rtk": {
+    "rawTestBytes": 419,
+    "compressedTestBytes": 109,
+    "failurePreserved": true
+  },
+  "limits": [
+    "Measured local tool output, not subscription billing or full-task model tokens.",
+    "RTK and Context Mode were tested on separate outputs, never stacked."
+  ],
+  "tokenizerEstimate": {
+    "encoding": "o200k_base",
+    "raw": 209016,
+    "reduced": 34,
+    "savedPercent": 99.984,
+    "actualBilledTokens": false
+  }
+}

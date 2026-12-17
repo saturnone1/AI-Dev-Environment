@@ -1,0 +1,6 @@
+{
+  "name": "ai-review",
+  "version": "1.0.5",
+  "description": "Independent read-only cross-review with subscription CLI authentication",
+  "author": { "name": "Local AI Development Environment" }
+}

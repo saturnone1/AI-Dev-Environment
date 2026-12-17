@@ -1,0 +1,14 @@
+{
+  "project": "obra/superpowers",
+  "version": "7.0.2",
+  "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "installedSkills": [
+    "brainstorming",
+    "writing-plans",
+    "test-driven-development",
+    "systematic-debugging",
+    "verification-before-completion",
+    "using-git-worktrees"
+  ],
+  "adaptation": "Unmodified procedure directories behind one lazy skill gateway; no startup hook, using-superpowers loader, parallel dispatcher or second reviewer."
+}

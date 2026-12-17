@@ -1,0 +1,218 @@
+[
+  {
+    "repo": "openai/codex",
+    "policy": "preserve-existing-official-cli",
+    "url": "https://github.com/openai/codex",
+    "commit": "c69fa8fee98a768903ac168e698a098964642eea",
+    "reviewedAt": "2026-12-04T09:28:20.489Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "anthropics/claude-code",
+    "policy": "preserve-existing-official-cli",
+    "url": "https://github.com/anthropics/claude-code",
+    "commit": "310ef75bcc816862fb61543c309ac7a5ebdb15eb",
+    "reviewedAt": "2026-12-04T09:28:21.763Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "openai/codex-plugin-cc",
+    "policy": "official-read-only-review",
+    "url": "https://github.com/openai/codex-plugin-cc",
+    "commit": "db52e28f4d9ded852ab3942cea316258ae4ef346",
+    "reviewedAt": "2026-12-04T09:28:22.652Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "lzhgus/cc-plugin-codex",
+    "policy": "quarantine-upstream-permission-bypass; use restricted-local-bridge",
+    "url": "https://github.com/lzhgus/cc-plugin-codex",
+    "commit": "b198c3d24c3e13526d927eb8c085ab0b1803b8be",
+    "reviewedAt": "2026-12-04T09:28:24.286Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "obra/superpowers",
+    "policy": "selected-procedures-only",
+    "url": "https://github.com/obra/superpowers",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "reviewedAt": "2026-12-04T09:28:25.972Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "Fission-AI/OpenSpec",
+    "policy": "core",
+    "url": "https://github.com/Fission-AI/OpenSpec",
+    "commit": "7413e4142d8e1639f03dd718f654b771cc2b874d",
+    "reviewedAt": "2026-12-04T09:28:27.081Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "Yeachan-Heo/oh-my-codex",
+    "policy": "wsl-lab-only; no-oauth-reuse-integrations",
+    "url": "https://github.com/Yeachan-Heo/oh-my-codex",
+    "commit": "8fb138daeae8d3dc4d3314988eadd18cf3f8372b",
+    "reviewedAt": "2026-12-04T09:28:28.162Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "openai/skills",
+    "policy": "deprecated-reference",
+    "url": "https://github.com/openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "reviewedAt": "2026-12-04T09:28:29.772Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "openai/plugins",
+    "policy": "current-official-catalog",
+    "url": "https://github.com/openai/plugins",
+    "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+    "reviewedAt": "2026-12-04T09:28:31.550Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "oraios/serena",
+    "policy": "project-semantic-profile",
+    "url": "https://github.com/oraios/serena",
+    "commit": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
+    "reviewedAt": "2026-12-04T09:28:33.250Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "mksglu/context-mode",
+    "policy": "local-only-opt-in",
+    "url": "https://github.com/mksglu/context-mode",
+    "commit": "593777aeab0e5330e4ca127a29ab5fb0fd3e5347",
+    "reviewedAt": "2026-12-04T09:28:35.040Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "upstash/context7",
+    "policy": "remote-docs-opt-in; free-only",
+    "url": "https://github.com/upstash/context7",
+    "commit": "87db9cee348f295c711a792586430bc3861e228d",
+    "reviewedAt": "2026-12-04T09:28:38.086Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "microsoft/playwright-mcp",
+    "policy": "web-opt-in",
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "commit": "1c3292069e5e04b6f206734eaa64464c6fc10cea",
+    "reviewedAt": "2026-12-04T09:28:39.086Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "policy": "web-debug-opt-in; telemetry-crux-update-checks-off",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "commit": "dff6128a7aca57ad2b8655285adeacd00a1b4d5f",
+    "reviewedAt": "2026-12-04T09:28:40.201Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "ast-grep/ast-grep",
+    "policy": "core",
+    "url": "https://github.com/ast-grep/ast-grep",
+    "commit": "6af5cdc473fa838039a23a4b43819eaa9a610074",
+    "reviewedAt": "2026-12-04T09:28:43.407Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "BurntSushi/ripgrep",
+    "policy": "core",
+    "url": "https://github.com/BurntSushi/ripgrep",
+    "commit": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+    "reviewedAt": "2026-12-04T09:28:46.905Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "ccusage/ccusage",
+    "policy": "on-demand-local-usage",
+    "url": "https://github.com/ccusage/ccusage",
+    "commit": "c415dd4da37a7f1121d58081a9f6f36ec0be2e1d",
+    "reviewedAt": "2026-12-04T09:28:48.931Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "policy": "reference-only; no-wholesale-install",
+    "url": "https://github.com/affaan-m/ECC",
+    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "reviewedAt": "2026-12-04T09:28:52.567Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "garrytan/gstack",
+    "policy": "reference-only",
+    "url": "https://github.com/garrytan/gstack",
+    "commit": "92d64a9e1135afac4ea2e9688a3d074e2de3dec6",
+    "reviewedAt": "2026-12-04T09:28:55.062Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "thedotmack/claude-mem",
+    "policy": "excluded-memory-overlap",
+    "url": "https://github.com/thedotmack/claude-mem",
+    "commit": "1b4532d11b65b351926c961118ac7188641bcc7b",
+    "reviewedAt": "2026-12-04T09:28:57.086Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "gastownhall/beads",
+    "policy": "excluded-openspec-markdown-overlap",
+    "url": "https://github.com/gastownhall/beads",
+    "commit": "c9d5848a9f844883f269ec59442bb95a0fdc5311",
+    "reviewedAt": "2026-12-04T09:28:59.457Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "rtk-ai/rtk",
+    "policy": "ablation-candidate; never-stack-output-compression",
+    "url": "https://github.com/rtk-ai/rtk",
+    "commit": "c089965bb45fab320403b5f560969d92b22b4f65",
+    "reviewedAt": "2026-12-04T09:29:02.213Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "evilmartians/lefthook",
+    "policy": "new-project-hooks-only",
+    "url": "https://github.com/evilmartians/lefthook",
+    "commit": "7f5b742bcac06574ee57375ed8babf34e1c51e1d",
+    "reviewedAt": "2026-12-04T09:29:05.034Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  },
+  {
+    "repo": "gitleaks/gitleaks",
+    "policy": "core-secret-scanning",
+    "url": "https://github.com/gitleaks/gitleaks",
+    "commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+    "reviewedAt": "2026-12-04T09:29:07.769Z",
+    "reviewScope": "git-head-pin; executable-source-audit-required-before-enabling",
+    "apiMetadataUnavailable": true
+  }
+]

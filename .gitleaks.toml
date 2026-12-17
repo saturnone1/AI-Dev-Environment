@@ -1,0 +1,11 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Local dependencies, upstream examples and private runtime files are not repository source"
+paths = [
+  '''(^|/)\.tools/''',
+  '''(^|/)\.local/''',
+  '''(^|/)node_modules/''',
+  '''(^|/)\.playwright-mcp/'''
+]

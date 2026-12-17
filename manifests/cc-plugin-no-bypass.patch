@@ -1,0 +1,39 @@
+diff --git a/plugins/cc/scripts/lib/claude.mjs b/plugins/cc/scripts/lib/claude.mjs
+index 3e1849a..9decbde 100644
+--- a/plugins/cc/scripts/lib/claude.mjs
++++ b/plugins/cc/scripts/lib/claude.mjs
+@@ -32,7 +32,7 @@ export function ping() {
+   if (!bin) return { ok: false, detail: "claude binary not found on PATH" };
+   const res = runForeground({
+     cmd: bin,
+-    args: ["-p", "Reply with the single word: ok", "--output-format", "json", "--dangerously-skip-permissions"],
++    args: ["-p", "Reply with the single word: ok", "--output-format", "json", "--tools", "", "--permission-mode", "dontAsk"],
+     timeoutMs: PING_TIMEOUT_MS,
+   });
+   if (res.timedOut) return { ok: false, detail: "timed out waiting for claude", raw: res };
+@@ -57,7 +57,7 @@ export function buildArgs({
+   appendSystemPrompt,
+   jsonSchema,
+   name,
+-  dangerousSkipPermissions = true,
++  dangerousSkipPermissions = false,
+   extraArgs = [],
+ }) {
+   const args = ["-p", prompt || ""];
+@@ -72,7 +72,7 @@ export function buildArgs({
+   if (name) args.push("--name", name);
+   if (systemPrompt) args.push("--system-prompt", systemPrompt);
+   if (appendSystemPrompt) args.push("--append-system-prompt", appendSystemPrompt);
+-  if (dangerousSkipPermissions) args.push("--dangerously-skip-permissions");
++  if (dangerousSkipPermissions) throw new Error("Permission bypass is prohibited by AI-Dev policy");
+   if (Array.isArray(addDir)) {
+     for (const d of addDir) args.push("--add-dir", d);
+   } else if (addDir) {
+@@ -87,6 +87,7 @@ export function buildArgs({
+   if (jsonSchema) {
+     args.push("--json-schema", typeof jsonSchema === "string" ? jsonSchema : JSON.stringify(jsonSchema));
+   }
++  if (extraArgs.some(a => /dangerously|bypassPermissions/.test(a))) throw new Error("Permission bypass argument rejected");
+   args.push(...extraArgs);
+   return args;
+ }

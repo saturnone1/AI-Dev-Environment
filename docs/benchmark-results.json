@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-04T09:51:57.172Z",
+  "model": "gpt-5.6-sol",
+  "effort": "high",
+  "repetitions": 1,
+  "baseline": {
+    "runs": 3,
+    "passed": 3,
+    "medianElapsedMs": 57052,
+    "medianTokens": 84987
+  },
+  "extended": {
+    "runs": 3,
+    "passed": 3,
+    "medianElapsedMs": 56338,
+    "medianTokens": 94597
+  },
+  "results": [
+    {
+      "task": "node-cart",
+      "variant": "baseline",
+      "repeat": 1,
+      "status": "passed",
+      "agentExit": 0,
+      "timedOut": false,
+      "elapsedMs": 52853,
+      "usage": {
+        "input_tokens": 82285,
+        "cached_input_tokens": 70784,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1787,
+        "reasoning_output_tokens": 351
+      },
+      "testPassed": true,
+      "testFilesIntact": true,
+      "userInterventions": 0,
+      "interventionPolicy": "noninteractive; any request for input fails rather than receiving help",
+      "testOutput": "✔ empty and valid (1.2847ms)\n✔ reject invalid (0.3909ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 113.1348\n",
+      "failure": null
+    },
+    {
+      "task": "node-cart",
+      "variant": "extended",
+      "repeat": 1,
+      "status": "passed",
+      "agentExit": 0,
+      "timedOut": false,
+      "elapsedMs": 43981,
+      "usage": {
+        "input_tokens": 64969,
+        "cached_input_tokens": 53248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1482,
+        "reasoning_output_tokens": 250
+      },
+      "testPassed": true,
+      "testFilesIntact": true,
+      "userInterventions": 0,
+      "interventionPolicy": "noninteractive; any request for input fails rather than receiving help",
+      "testOutput": "✔ empty and valid (0.8064ms)\n✔ reject invalid (0.2813ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 77.8509\n",
+      "failure": null
+    },
+    {
+      "task": "python-ports",
+      "variant": "extended",
+      "repeat": 1,
+      "status": "passed",
+      "agentExit": 0,
+      "timedOut": false,
+      "elapsedMs": 56338,
+      "usage": {
+        "input_tokens": 92624,
+        "cached_input_tokens": 80384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1973,
+        "reasoning_output_tokens": 459
+      },
+      "testPassed": true,
+      "testFilesIntact": true,
+      "userInterventions": 0,
+      "interventionPolicy": "noninteractive; any request for input fails rather than receiving help",
+      "testOutput": "..\r\n----------------------------------------------------------------------\r\nRan 2 tests in 0.000s\r\n\r\nOK\r\n",
+      "failure": null
+    },
+    {
+      "task": "python-ports",
+      "variant": "baseline",
+      "repeat": 1,
+      "status": "passed",
+      "agentExit": 0,
+      "timedOut": false,
+      "elapsedMs": 57052,
+      "usage": {
+        "input_tokens": 82894,
+        "cached_input_tokens": 71424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2093,
+        "reasoning_output_tokens": 418
+      },
+      "testPassed": true,
+      "testFilesIntact": true,
+      "userInterventions": 0,
+      "interventionPolicy": "noninteractive; any request for input fails rather than receiving help",
+      "testOutput": "..\r\n----------------------------------------------------------------------\r\nRan 2 tests in 0.000s\r\n\r\nOK\r\n",
+      "failure": null
+    },
+    {
+      "task": "dotnet-pricing",
+      "variant": "baseline",
+      "repeat": 1,
+      "status": "passed",
+      "agentExit": 0,
+      "timedOut": false,
+      "elapsedMs": 73496,
+      "usage": {
+        "input_tokens": 98748,
+        "cached_input_tokens": 93696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2667,
+        "reasoning_output_tokens": 852
+      },
+      "testPassed": true,
+      "testFilesIntact": true,
+      "userInterventions": 0,
+      "interventionPolicy": "noninteractive; any request for input fails rather than receiving help",
+      "testOutput": "7 pricing cases passed\r\n",
+      "failure": null
+    },
+    {
+      "task": "dotnet-pricing",
+      "variant": "extended",
+      "repeat": 1,
+      "status": "passed",
+      "agentExit": 0,
+      "timedOut": false,
+      "elapsedMs": 100989,
+      "usage": {
+        "input_tokens": 153914,
+        "cached_input_tokens": 133760,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3573,
+        "reasoning_output_tokens": 1289
+      },
+      "testPassed": true,
+      "testFilesIntact": true,
+      "userInterventions": 0,
+      "interventionPolicy": "noninteractive; any request for input fails rather than receiving help",
+      "testOutput": "7 pricing cases passed\r\n",
+      "failure": null
+    }
+  ],
+  "limitations": [
+    "Small sample; provisional results only.",
+    "Global official system skills may be common to both variants.",
+    "Extension comparison isolates managed guidance; optional MCP and cross-review disabled for these small tasks.",
+    "No API cost estimated from subscription usage.",
+    "The Windows user global AGENTS guidance remained common to both variants. This is a practical baseline, not a fully factory-clean installation."
+  ],
+  "decision": "Keep optional MCP/orchestration disabled by default; no expanded repeated experiment justified by this pilot."
+}

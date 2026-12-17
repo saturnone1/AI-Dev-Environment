@@ -1,0 +1,1 @@
+{"name":"ai-dev-environment","owner":{"name":"Local AI Development Environment"},"plugins":[{"name":"expert-workflows","source":"./plugins/expert-workflows","version":"1.1.0"}]}

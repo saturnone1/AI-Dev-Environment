@@ -1,0 +1,117 @@
+{
+  "registry": "https://registry.npmjs.org/",
+  "core": {
+    "@ast-grep/cli": "0.51.3",
+    "@fission-ai/openspec": "2.3.0",
+    "ccusage": "20.1.2",
+    "lefthook": "2.2.4"
+  },
+  "web": {
+    "@playwright/mcp": "0.0.86",
+    "chrome-devtools-mcp": "1.15.0"
+  },
+  "context": {
+    "context-mode": "2.2.7"
+  },
+  "orchestration": {
+    "oh-my-codex": "0.22.35"
+  },
+  "sources": [
+    {
+      "repo": "openai/codex",
+      "policy": "preserve-existing-official-cli"
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "policy": "preserve-existing-official-cli"
+    },
+    {
+      "repo": "openai/codex-plugin-cc",
+      "policy": "official-read-only-review"
+    },
+    {
+      "repo": "lzhgus/cc-plugin-codex",
+      "policy": "quarantine-upstream-permission-bypass; use restricted-local-bridge"
+    },
+    {
+      "repo": "obra/superpowers",
+      "policy": "selected-procedures-only"
+    },
+    {
+      "repo": "Fission-AI/OpenSpec",
+      "policy": "core"
+    },
+    {
+      "repo": "Yeachan-Heo/oh-my-codex",
+      "policy": "pinned-expert-wsl-team; exclusive-native; no-oauth-reuse-integrations"
+    },
+    {
+      "repo": "openai/skills",
+      "policy": "deprecated-reference"
+    },
+    {
+      "repo": "openai/plugins",
+      "policy": "current-official-catalog"
+    },
+    {
+      "repo": "oraios/serena",
+      "policy": "canonical-global-semantic-mcp"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "policy": "canonical-global-codex-mcp-and-claude-plugin; no-autoapprove"
+    },
+    {
+      "repo": "upstash/context7",
+      "policy": "canonical-global-public-docs; free-only"
+    },
+    {
+      "repo": "microsoft/playwright-mcp",
+      "policy": "web-opt-in"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "policy": "web-debug-opt-in; telemetry-crux-update-checks-off"
+    },
+    {
+      "repo": "ast-grep/ast-grep",
+      "policy": "core"
+    },
+    {
+      "repo": "BurntSushi/ripgrep",
+      "policy": "core"
+    },
+    {
+      "repo": "ccusage/ccusage",
+      "policy": "on-demand-local-usage"
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "policy": "reference-only; no-wholesale-install"
+    },
+    {
+      "repo": "garrytan/gstack",
+      "policy": "reference-only"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "policy": "excluded-memory-overlap"
+    },
+    {
+      "repo": "gastownhall/beads",
+      "policy": "excluded-openspec-markdown-overlap"
+    },
+    {
+      "repo": "rtk-ai/rtk",
+      "policy": "windows-oss; no-proxy; no-auto-rewrite; never-stack-output-compression"
+    },
+    {
+      "repo": "evilmartians/lefthook",
+      "policy": "new-project-hooks-only"
+    },
+    {
+      "repo": "gitleaks/gitleaks",
+      "policy": "core-secret-scanning"
+    }
+  ]
+}

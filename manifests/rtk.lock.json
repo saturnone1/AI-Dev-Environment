@@ -1,0 +1,8 @@
+{
+  "version": "v1.3.0",
+  "edition": "OSS",
+  "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-pc-windows-msvc.zip",
+  "sha256": "dafffdafcaf7213a5ce125e5d1ffe17207ce93bbb7b69214199b0bef11dc1341",
+  "proxyInstalled": false,
+  "autoRewriteHookInstalled": false
+}

@@ -1,0 +1,11 @@
+{
+  "generated": true,
+  "source": "scripts/shared",
+  "sha256": {
+    "review-mcp.mjs": "d1bff64a5051cc35c7a7324b348d3e961e5cbd30b8bde51bade597554d01b11e",
+    "review-jobs.mjs": "49a4c58eee1f8fa15283b9bbea30a29e3dd9d47f8f1283e61c059b37c9e132f2",
+    "review.mjs": "cccce39524d7c682b4488759a0e6bed61611be867ecfabee3465154c8241bbb4",
+    "process.mjs": "006daaf42dfbf3d28d5873f487d3a20f7e9c882a8b1a0a5d6503b259fb5feff5",
+    "state.mjs": "5d42d906caaff3d5b3c2f372f377adc9c5d8e23fa3abc97c2b9c93516afb038f"
+  }
+}

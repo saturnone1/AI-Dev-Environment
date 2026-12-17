@@ -1,0 +1,6 @@
+pre-commit:
+  commands:
+    secrets:
+      run: node scripts/shared/tool.mjs gitleaks git --staged --redact --no-banner
+    tests:
+      run: node --test tests/*.test.mjs

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ai-dev-review": {
+      "command": "node",
+      "args": ["./scripts/review-mcp.mjs"],
+      "cwd": "."
+    }
+  }
+}

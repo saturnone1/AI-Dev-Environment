@@ -1,0 +1,6 @@
+# Managed by AI-Dev-Environment. Native approval rules; no blanket allow.
+prefix_rule(pattern=["git", "push"], decision="prompt")
+prefix_rule(pattern=["git", "reset", "--hard"], decision="prompt")
+prefix_rule(pattern=["git", "clean", "-f"], decision="prompt")
+prefix_rule(pattern=["git", "clean", "-fd"], decision="prompt")
+prefix_rule(pattern=["git", "clean", "-fdx"], decision="prompt")
